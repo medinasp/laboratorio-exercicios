@@ -25,5 +25,14 @@ static class Exercicio
 
         Console.WriteLine("Mean: " + mean);
         Console.WriteLine("Mean Validated: " + meanValidated);
+
+        // 3 - C# — Languages
+        var teacher = new LanguageTeacher();
+
+        teacher.AddLanguageStudent("Inglês");
+        teacher.AddLanguageStudent("Espanhol");
+        teacher.AddLanguageTeacher("Francês");
+
+        teacher.Teach("Francês");
     }
 }
